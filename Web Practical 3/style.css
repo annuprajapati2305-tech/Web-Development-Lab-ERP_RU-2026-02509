@@ -1,0 +1,11 @@
+body { margin: 0; font-family: Verdana, sans-serif; background: #eef3f8; color: #1d2b3a; }
+header { background: #17456b; color: #fff; text-align: center; padding: 20px; }
+main { display: flex; justify-content: center; gap: 20px; padding: 20px; }
+section { width: 30%; margin: 10px 0; padding: 20px; background: #fff; border: 2px solid #17456b; border-radius: 8px; }
+section:hover { background: #fff6d6; }
+a { color: #17456b; }
+a:hover { color: #c2410c; }
+@media (max-width: 700px) {
+  main { flex-direction: column; }
+  section { width: auto; margin: 0; }
+}
